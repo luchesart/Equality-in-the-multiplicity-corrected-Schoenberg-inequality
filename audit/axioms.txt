@@ -1,0 +1,72 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+2026-11-28
+
+'PolynomialGeometry.Source.derivative_sourcePolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolynomialGeometry.Source.numerator_ne_zero_at_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolynomialGeometry.Source.numerator_isMonicOfDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolynomialGeometry.Source.moments_vanish_of_numerator_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolynomialGeometry.PolynomialRecovery.integer_source_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolynomialGeometry.PolynomialRecovery.logarithmic_derivative_of_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolynomialGeometry.CompressionDet.positive_weight_compression_charpoly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolynomialGeometry.CopyEquivalence.copyCoordinateEquiv_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolynomialGeometry.CopyEquivalence.copyCoordinateEquiv_block_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolynomialGeometry.Copies.inherited_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRadius.center_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.grouped_corrected_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.polynomial_corrected_schoenberg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.cubic_correction_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.grouped_radial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.polynomial_radial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.polynomial_strict_of_radial_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.polynomial_roots_equidistant_of_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.simple_equality_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.equidistant_root_is_barycenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.circle_moments_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.single_position_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.sourceLine_grouped_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.polygon_polynomial_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.grouped_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.polynomial_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Boundary.boundaryFactor_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Boundary.boundaryFactor_rootMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Boundary.normalized_product_derivative_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.Boundary.normalized_factor_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Boundary.trinomial_product_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Boundary.trinomial_root_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Boundary.prescribed_boundary_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Crossing.disk_boundary_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Crossing.rational_boundary_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Crossing.nonnegative_boundary_set_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Crossing.sharp_disk_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Crossing.boundary_crossing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Crossing.boundary_crossing_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Crossing.sharp_boundary_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.multiple_position_eq_centroid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.polynomial_strict_of_two_multiple_positions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.Audit.radialExample_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Audit.shifted_repeated_triangle_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Audit.unequal_real_multiplicities_equality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.Audit.boundary_m2_k3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Audit.boundary_crossing_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Audit.quartic_nearest_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Audit.quartic_exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Audit.quartic_radial_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Audit.quintic_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Audit.quintic_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
