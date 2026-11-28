@@ -1,4 +1,4 @@
-Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Lean 4.24.0
 mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7
 2026-11-28
 
@@ -56,6 +56,100 @@ mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7
 'SchoenbergStarter.Crossing.sharp_boundary_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SchoenbergStarter.multiple_position_eq_centroid' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SchoenbergStarter.polynomial_strict_of_two_multiple_positions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.Control.centered_polygon_deadbeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.poleAtGain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.mem_positiveGainLocations_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.feedback_denominator_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.sharp_positive_feedback_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.feedback_gains_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.polynomial_input_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.outputNulling_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.zero_output_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.zeroing_input_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.zero_dynamics_eq_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.diagonal_resolvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.normalized_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.polynomial_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.equal_residue_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Control.equal_residue_coalescence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.cubic_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.pole_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.simple_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.three_stable_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.doubled_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.doubled_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.split_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.split_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.split_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.split_zero_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.split_coprime_at_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.triangle_transfer_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.original_double_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.ControlTriangle.split_locations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Isoperimetric.polygonConstant_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Isoperimetric.polynomial_noncollinear_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.Isoperimetric.regular_hull_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Isoperimetric.support_hull_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Isoperimetric.polynomial_hull_equality_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.Isoperimetric.polynomial_isoperimetric_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.PolygonAngles.exists_angle_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonAngles.angle_scale_perimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.regularVertex_of_edge_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.regularVertex_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.card_regular_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.regularVertex_common_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.commonPower_iff_regularBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.PolygonMetric.metric_equality_of_regularVertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.PolygonEnergy.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonEnergy.equal_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonEnergy.chord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonEnergy.closed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonInequality.edgeList_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonInequality.edgeList_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonInequality.edgeList_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonInequality.edgeList_area2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonInequality.closed_iso_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonInequality.closed_iso_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.step_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.regularVertex_closes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.signedArea_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.regularPolygon_signedArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.regularPolygon_perimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.regularPolygon_metric_equality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.PolygonMetric.skipped_neighbour_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.regular_hull_order_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.regular_support_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonMetric.closed_iso_equality_iff_regularVertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.PolygonMetric.closed_iso_sharp_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonEnergy.displacement_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonEnergy.area2_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonEnergy.displacement_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonEnergy.energy_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonEnergy.angle_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonEnergy.area2_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonEnergy.tightPair_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.PolygonEnergy.uniform_rotation_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Audit.stable_triangle_deadbeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchoenbergStarter.Audit.IsoperimetricTriangle.same_support_and_equality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchoenbergStarter.Audit.IsoperimetricTriangle.doubled_triangle_strict_gap' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
 'SchoenbergStarter.Audit.radialExample_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

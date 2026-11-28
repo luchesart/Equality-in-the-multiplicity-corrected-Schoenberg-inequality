@@ -1,0 +1,10 @@
+Modular project, Lean 4.24.0
+Mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+
+Normal command: lake build
+Build completed successfully (3239 jobs).
+
+Reproduce: bash audit/check-all-axioms.sh
+985 compiled theorem declarations (including compiler-generated and private theorems); axioms: [propext,
+ Quot.sound,
+ Classical.choice]

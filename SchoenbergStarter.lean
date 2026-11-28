@@ -1,3 +1,18 @@
+import SchoenbergStarter.ControlDeadbeat
+import SchoenbergStarter.ControlFeedback
+import SchoenbergStarter.ControlPolynomial
+import SchoenbergStarter.ControlRealization
+import SchoenbergStarter.ControlTriangle
+import SchoenbergStarter.Isoperimetric
+import SchoenbergStarter.IsoperimetricHull
+import SchoenbergStarter.PolygonAngles
+import SchoenbergStarter.PolygonBoundary
+import SchoenbergStarter.PolygonEnergy
+import SchoenbergStarter.PolygonInequality
+import SchoenbergStarter.PolygonMetric
+import SchoenbergStarter.PolygonOrder
+import SchoenbergStarter.PolygonSharp
+import SchoenbergStarter.PolygonTurns
 import PolynomialGeometry
 import SchoenbergStarter.RegularPolygon
 import SchoenbergStarter.StepOne
@@ -89,3 +104,78 @@ See README.md for the paper correspondence and build instructions. -/
 -- Polynomial form of the centroid argument used in the quintic example.
 #print axioms SchoenbergStarter.multiple_position_eq_centroid
 #print axioms SchoenbergStarter.polynomial_strict_of_two_multiple_positions
+
+-- Geometry and control applications.
+#print axioms SchoenbergStarter.Control.centered_polygon_deadbeat
+#print axioms SchoenbergStarter.Control.poleAtGain_iff
+#print axioms SchoenbergStarter.Control.mem_positiveGainLocations_iff
+#print axioms SchoenbergStarter.Control.feedback_denominator_degree
+#print axioms SchoenbergStarter.Control.sharp_positive_feedback_count
+#print axioms SchoenbergStarter.Control.feedback_gains_three
+#print axioms SchoenbergStarter.Control.polynomial_input_realization
+#print axioms SchoenbergStarter.Control.outputNulling_iterate
+#print axioms SchoenbergStarter.Control.zero_output_iff
+#print axioms SchoenbergStarter.Control.zeroing_input_iff
+#print axioms SchoenbergStarter.Control.zero_dynamics_eq_compression
+#print axioms SchoenbergStarter.Control.diagonal_resolvent
+#print axioms SchoenbergStarter.Control.normalized_transfer
+#print axioms SchoenbergStarter.Control.polynomial_transfer
+#print axioms SchoenbergStarter.Control.equal_residue_numerator
+#print axioms SchoenbergStarter.Control.equal_residue_coalescence_iff
+#print axioms SchoenbergStarter.ControlTriangle.cubic_transfer
+#print axioms SchoenbergStarter.ControlTriangle.pole_radius
+#print axioms SchoenbergStarter.ControlTriangle.simple_poles
+#print axioms SchoenbergStarter.ControlTriangle.three_stable_poles
+#print axioms SchoenbergStarter.ControlTriangle.doubled_residues
+#print axioms SchoenbergStarter.ControlTriangle.doubled_transfer
+#print axioms SchoenbergStarter.ControlTriangle.split_distinct
+#print axioms SchoenbergStarter.ControlTriangle.split_factorization
+#print axioms SchoenbergStarter.ControlTriangle.split_roots
+#print axioms SchoenbergStarter.ControlTriangle.split_zero_radius
+#print axioms SchoenbergStarter.ControlTriangle.split_coprime_at_roots
+#print axioms SchoenbergStarter.ControlTriangle.triangle_transfer_zeros
+#print axioms SchoenbergStarter.ControlTriangle.original_double_zero
+#print axioms SchoenbergStarter.ControlTriangle.split_locations
+#print axioms SchoenbergStarter.Isoperimetric.polygonConstant_strict
+#print axioms SchoenbergStarter.Isoperimetric.polynomial_noncollinear_support_iff
+#print axioms SchoenbergStarter.Isoperimetric.regular_hull_vertices
+#print axioms SchoenbergStarter.Isoperimetric.support_hull_equality_iff
+#print axioms SchoenbergStarter.Isoperimetric.polynomial_hull_equality_iff
+#print axioms SchoenbergStarter.Isoperimetric.polynomial_isoperimetric_iff
+#print axioms SchoenbergStarter.PolygonAngles.exists_angle_scale
+#print axioms SchoenbergStarter.PolygonAngles.angle_scale_perimeter
+#print axioms SchoenbergStarter.PolygonMetric.regularVertex_of_edge_turns
+#print axioms SchoenbergStarter.PolygonMetric.regularVertex_injOn
+#print axioms SchoenbergStarter.PolygonMetric.card_regular_boundary
+#print axioms SchoenbergStarter.PolygonMetric.regularVertex_common_power
+#print axioms SchoenbergStarter.PolygonMetric.commonPower_iff_regularBoundary
+#print axioms SchoenbergStarter.PolygonMetric.metric_equality_of_regularVertex
+#print axioms SchoenbergStarter.PolygonEnergy.pair_bound
+#print axioms SchoenbergStarter.PolygonEnergy.equal_turn
+#print axioms SchoenbergStarter.PolygonEnergy.chord_bound
+#print axioms SchoenbergStarter.PolygonEnergy.closed_bound
+#print axioms SchoenbergStarter.PolygonInequality.edgeList_angle
+#print axioms SchoenbergStarter.PolygonInequality.edgeList_displacement
+#print axioms SchoenbergStarter.PolygonInequality.edgeList_energy
+#print axioms SchoenbergStarter.PolygonInequality.edgeList_area2
+#print axioms SchoenbergStarter.PolygonInequality.closed_iso_bound
+#print axioms SchoenbergStarter.PolygonInequality.closed_iso_tight
+#print axioms SchoenbergStarter.PolygonMetric.step_primitive
+#print axioms SchoenbergStarter.PolygonMetric.regularVertex_closes
+#print axioms SchoenbergStarter.PolygonMetric.signedArea_translate
+#print axioms SchoenbergStarter.PolygonMetric.regularPolygon_signedArea
+#print axioms SchoenbergStarter.PolygonMetric.regularPolygon_perimeter
+#print axioms SchoenbergStarter.PolygonMetric.regularPolygon_metric_equality
+#print axioms SchoenbergStarter.PolygonMetric.skipped_neighbour_right
+#print axioms SchoenbergStarter.PolygonMetric.regular_hull_order_equality
+#print axioms SchoenbergStarter.PolygonMetric.regular_support_left
+#print axioms SchoenbergStarter.PolygonMetric.closed_iso_equality_iff_regularVertex
+#print axioms SchoenbergStarter.PolygonMetric.closed_iso_sharp_support
+#print axioms SchoenbergStarter.PolygonEnergy.displacement_append
+#print axioms SchoenbergStarter.PolygonEnergy.area2_append
+#print axioms SchoenbergStarter.PolygonEnergy.displacement_rotate
+#print axioms SchoenbergStarter.PolygonEnergy.energy_rotate
+#print axioms SchoenbergStarter.PolygonEnergy.angle_rotate
+#print axioms SchoenbergStarter.PolygonEnergy.area2_rotate
+#print axioms SchoenbergStarter.PolygonEnergy.tightPair_at
+#print axioms SchoenbergStarter.PolygonEnergy.uniform_rotation_at

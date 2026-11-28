@@ -21,6 +21,26 @@ The public Lean Web editor can also load this file. After publishing the reposit
 
 To publish the map from this repository, keep `index.html` at the root. In **Settings → Pages**, choose **Deploy from a branch**, select the branch containing the file and choose **/(root)**.
 
+## From the root hull to zero dynamics
+
+The [published proof map](https://luchesart.github.io/Equality-in-the-multiplicity-corrected-Schoenberg-inequality/) includes interactive numerical examples. For the map packaged with this release, open `index.html` in the GitHub bundle.
+
+The isoperimetric characterization uses the perimeter of a counterclockwise boundary of the root hull and its shoelace area. Polygonal equality forces its sides to turn through equal angles. The strict change in the polygon constant as the vertex count increases accounts for roots that lie inside the hull or on its edges. Relative multiplicities supply the remaining condition for corrected Schoenberg equality.
+
+Give each distinct root of a degree-`n` polynomial `p` a residue equal to its multiplicity divided by `n`. The corresponding diagonal system has transfer function `p′/(n p)`. A unique input keeps the output zero, and the constrained state evolves on the orthogonal complement of the source vector. A centered regular polygon with equal residues has exact nilpotency index `K − 1` there. For a stable equilateral triangle of radius one half, doubling one polynomial-root multiplicity keeps the three poles and splits the double transmission zero into two simple zeros. In positive feedback the sharp boundary count bounds the number of unit-circle locations reached as the gain varies.
+
+| Application | Source |
+| --- | --- |
+| Sharp perimeter–area inequality and equality criterion | [PolygonSharp](SchoenbergStarter/PolygonSharp.lean) |
+| Isoperimetric characterization of the polynomial equality | [IsoperimetricHull](SchoenbergStarter/IsoperimetricHull.lean) |
+| Transfer function and the unique output-nulling input | [ControlRealization](SchoenbergStarter/ControlRealization.lean), [ControlPolynomial](SchoenbergStarter/ControlPolynomial.lean) |
+| Deadbeat zero dynamics on the centered polygon | [ControlDeadbeat](SchoenbergStarter/ControlDeadbeat.lean) |
+| Stable triangle, changed residues and the split zeros | [ControlTriangle](SchoenbergStarter/ControlTriangle.lean), [DeadbeatTriangle](audit/DeadbeatTriangle.lean) |
+| The same equilateral hull with equal and unequal multiplicities | [IsoperimetricTriangle](audit/IsoperimetricTriangle.lean) |
+| Sharp positive-feedback pole count and two exact gains | [ControlFeedback](SchoenbergStarter/ControlFeedback.lean) |
+
+After `lake build`, run `bash audit/check-all-axioms.sh` to reproduce the [project-wide axiom audit](audit/all-theorems.txt). It checks all 985 compiled theorem declarations, including private and compiler-generated declarations.
+
 ## The equality theorem
 
 For every complex polynomial `p` of degree at least two, **`SchoenbergStarter.polynomial_equality_iff`** proves that `polynomialDeficit p = polynomialCorrection p` holds exactly when the distinct roots lie on an affine real line in the complex plane, or
